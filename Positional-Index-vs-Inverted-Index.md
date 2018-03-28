@@ -18,6 +18,7 @@ The word to has a document frequency 993 and occurs 6 times in document 1 at pos
 + Phrase queries, use a merge algorithm recursively at the document level. 
 ## Pros/Cons: 
 Fast indexing
+
 Less efficient query's
 
 
@@ -41,6 +42,7 @@ Document 2: Quick brown foxes
 ```
 ## Pros/Cons: 
 Fast query
+
 Slower indexing
 
 [Previous](https://github.com/nglthu/infoRetrieval/blob/master/README.md)
