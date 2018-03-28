@@ -1,4 +1,4 @@
-[Previous](https://github.com/nglthu/infoRetrieval/readme.md)
+[Previous](https://github.com/nglthu/infoRetrieval/blob/master/README.md)
 # Positional index:
 ## Explain:
 •Each term in the vocabulary, store postings of the form docID (position1, position2,..)
@@ -42,4 +42,4 @@ Document 2: Quick brown foxes
 Fast query
 Slower indexing
 
-[Previous](https://github.com/nglthu/infoRetrieval/readme.md)
+[Previous](https://github.com/nglthu/infoRetrieval/blob/master/README.md)
