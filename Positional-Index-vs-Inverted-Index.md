@@ -28,17 +28,17 @@ Less efficient query's
 ```
 Document 1: The quick brown fox jumped
 Document 2: Quick brown foxes
+
+ Term	Doc1	Doc2
+ The	x	
+ quick	x	
+ brown	x	x
+ fox	x	
+ jumped	x	
+ Quick		x
+ foxes		x
+
 ```
-> Term	Doc1	Doc2
-> The	x	
-> quick	x	
-> brown	x	x
-> fox	x	
-> jumped	x	
-> Quick		x
-> foxes		x
-
-
 ## Pros/Cons: 
 Fast query
 Slower indexing
