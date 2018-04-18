@@ -7,11 +7,14 @@ Each of these biwords is a dictionary term.
 
 ## Example
 For example: 
+
 “Stanford University” 
 
 “Student Stanford"
 
 "Singer Adela"
+
+"Singing bowl"
 
 ## Negative
 Biword is not perfect with the phrase that contains more than two words. 
