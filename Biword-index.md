@@ -20,9 +20,9 @@ For example, using a list of words in Google search. Using inverted index is slo
 + It is the most search queries on a web search as many more queries are implicit phrase queries
 
 # Advantage that the index has over the inverted index:
-Biword index is not the standard solution but It is easy and understood by users. 
-All biwords could be a part of the compound strategy with longer phrase queries such as Boolean byword queries
-Optimise speed and performance in finding relevant documents for the search query. 
++ Biword index is not the standard solution but It is easy and understood by users. 
++ All biwords could be a part of the compound strategy with longer phrase queries such as Boolean byword queries
++ Optimise speed and performance in finding relevant documents for the search query. 
 
 **Reference:**
 
