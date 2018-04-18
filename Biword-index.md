@@ -1,11 +1,12 @@
+[Previous](https://github.com/nglthu/infoRetrieval)
 # Biword index 
    
 ## Describe         
-Biword consider every pair of consecutive term in a document as phrase (Manning, 2009, p.76).
+Biword considers every pair of a consecutive term in a document as phrase [(Manning, 2009, p.76)](http://nlp.stanford.edu/IR-book/information-retrieval-book.html).
 Each of these biwords is a dictionary term. 
 
 ## Example
-For example: “Stanford university” or “Student Stanford
+For example: “Stanford University” or “Student Stanford
 
 # How the index is different from the inverted index:   
 
@@ -27,3 +28,4 @@ Optimise speed and performance in finding relevant documents for the search quer
 
 Manning, C.D., Raghaven, P., & Schütze, H. (2009). An Introduction to Information Retrieval (Online ed.). Cambridge, MA: Cambridge University Press. Available at http://nlp.stanford.edu/IR-book/information-retrieval-book.html
 
+[Previous](https://github.com/nglthu/infoRetrieval)
