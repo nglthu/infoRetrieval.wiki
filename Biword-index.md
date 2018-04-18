@@ -6,7 +6,13 @@ Biword considers every pair of a consecutive term in a document as phrase [(Mann
 Each of these biwords is a dictionary term. 
 
 ## Example
-For example: “Stanford University” or “Student Stanford
+For example: 
+“Stanford University” or “Student Stanford
+"Singer Adela"
+
+## Negative
+Biword is not perfect with the phrase that contains more than two words. 
+In this case, the compound of all biwords should be a good solution as an example of Boolean biword index,
 
 # How the index is different from the inverted index:   
 
