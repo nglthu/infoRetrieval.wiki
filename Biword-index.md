@@ -10,7 +10,7 @@ For example: “Stanford university” or “Student Stanford
 # How the index is different from the inverted index:   
 
 Using phrase queries of the biword index is fast indexing and less efficient query
-The inverted index is the list of words and the documents. It contains two main files of vocabulary and occurrences. 
+The [inverted index](https://github.com/nglthu/infoRetrieval/wiki/Positional-Index-vs-Inverted-Index) is the list of words and the documents. It contains two main files of vocabulary and occurrences. 
 
 For example, using a list of words in Google search. Using inverted index is slower indexing and fast query     
 
