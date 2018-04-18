@@ -18,7 +18,7 @@ For example:
 
 ## Negative
 Biword is not perfect with the phrase that contains more than two words. 
-In this case, the compound of all biwords should be a good solution as an example of Boolean biword index,
+In this case, the compound of all biwords should be a good solution as an example of Boolean biword index.
 
 # How the index is different from the inverted index:   
 
