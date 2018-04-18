@@ -28,4 +28,4 @@ Optimise speed and performance in finding relevant documents for the search quer
 
 Manning, C.D., Raghaven, P., & Schütze, H. (2009). An Introduction to Information Retrieval (Online ed.). Cambridge, MA: Cambridge University Press. Available at http://nlp.stanford.edu/IR-book/information-retrieval-book.html
 
-[Previous](https://github.com/nglthu/infoRetrieval)
+[Previous](https://github.com/nglthu/infoRetrieval) [Next](https://github.com/nglthu/infoRetrieval/wiki/Positional-Index-vs-Inverted-Index)
