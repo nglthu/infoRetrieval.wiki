@@ -7,7 +7,10 @@ Each of these biwords is a dictionary term.
 
 ## Example
 For example: 
-“Stanford University” or “Student Stanford
+“Stanford University” 
+
+“Student Stanford"
+
 "Singer Adela"
 
 ## Negative
