@@ -24,7 +24,8 @@ Less efficient query's
 
 # Inverted index
 ## Explain 
-•For each term T, store a list of all documents containing term T. It is a list of all unique word that appears in any document.
++ A data structure that maps terms back to the parts of a document in which they occur 
++ For each term T, store a list of all documents containing term T. It is a list of all unique word that appears in any document.
 ## Example:
 ```
 Document 1: The quick brown fox jumped
