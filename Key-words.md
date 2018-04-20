@@ -11,7 +11,7 @@ The number of times that a word or term occurs in a document
 
 ## Examples
 
-"automation, automatic, automates"-->automat
+"automation, automatic, automates"&rarr;automat
 Porter's algorithm:
 ssess -->ss
 ies-->i
