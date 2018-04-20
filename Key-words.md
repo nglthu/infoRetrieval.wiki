@@ -12,11 +12,13 @@ The number of times that a word or term occurs in a document
 ## Examples
 
 "automation, automatic, automates"&rarr;automat
+
 Porter's algorithm:
-ssess -->ss
-ies-->i
-ational-->ate
-tional-->tion
+
++ ssess &rarr;ss
++ ies&rarr;i
++ ational&rarr;ate
++ tional&rarr;tion
 
 ## Positive
 Recall for queries
@@ -31,11 +33,11 @@ Transform to standard form according to syntactic category
 
 ## Example
 
-verb + ing --> verb
-noun + s --> noun
-am, are, is --> be
-car, cars, car's, cars' --> car
-The boy’s cars are different colors --> lemmatization --> the boy car be different color
++ verb + ing &rarr; verb
++ noun + s &rarr; noun
++ am, are, is &rarr;be
++ car, cars, car's, cars' &rarr; car
++ The boy’s cars are different colors &rarr; lemmatization &rarr; the boy car be different color
 
 # Stop words
 
